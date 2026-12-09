@@ -6,7 +6,7 @@ import Reveal3D from "./Reveal3D";
 
 export default function Footer() {
   return (
-    <footer className="relative px-6 py-20 text-center overflow-hidden">
+    <footer className="relative px-6 py-12 text-center overflow-hidden">
       <CornerMotif className="absolute top-4 left-4 w-16 h-16 opacity-70" />
       <CornerMotif className="absolute top-4 right-4 w-16 h-16 opacity-70 -scale-x-100" />
 

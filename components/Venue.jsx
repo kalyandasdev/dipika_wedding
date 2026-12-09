@@ -8,7 +8,7 @@ export default function Venue() {
   const mapHref = content.venue.mapUrl;
 
   return (
-    <section className="relative px-6 py-20 max-w-2xl mx-auto text-center">
+    <section className="relative px-6 py-12 max-w-2xl mx-auto text-center">
       <Reveal3D>
         <p className="font-body text-2xl text-gold-light mb-1">{content.venue.label.as}</p>
         <p className="font-display uppercase tracking-[0.25em] text-sm text-cream/60 mb-6">

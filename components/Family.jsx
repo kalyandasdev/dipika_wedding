@@ -6,7 +6,7 @@ import { DividerFlourish } from "./Motifs";
 
 export default function Family() {
   return (
-    <section className="relative px-6 py-20 max-w-2xl mx-auto text-center">
+    <section className="relative px-6 py-12 max-w-2xl mx-auto text-center">
       <motion.p
         initial={{ opacity: 0 }}
         whileInView={{ opacity: 1 }}

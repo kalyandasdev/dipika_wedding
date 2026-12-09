@@ -11,7 +11,7 @@ const EN_SPEED = 42;
 
 export default function InviteText() {
   return (
-    <section className="relative px-6 py-24 max-w-2xl mx-auto text-center">
+    <section className="relative px-6 py-12 max-w-2xl mx-auto text-center">
       <Reveal3D>
         <TiltCard className="relative mx-auto" maxTilt={7}>
           <div className="relative" style={{ transformStyle: "preserve-3d" }}>
