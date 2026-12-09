@@ -47,7 +47,17 @@ export default function Venue() {
             Contact
           </p>
           <p className="font-body text-lg text-cream">
-            {content.contacts.join("  •  ")}
+            {content.contacts.map((number, i) => (
+              <span key={number}>
+                {i > 0 && <span className="mx-3 text-gold-light/60">•</span>}
+                <a
+                  href={`tel:${number}`}
+                  className="hover:text-gold-light transition-colors duration-300"
+                >
+                  {number}
+                </a>
+              </span>
+            ))}
           </p>
         </div>
       </Reveal3D>
