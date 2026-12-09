@@ -43,22 +43,21 @@ export default function Venue() {
         </a>
 
         <div className="mt-10">
-          <p className="font-display uppercase tracking-[0.2em] text-xs text-cream/50 mb-2">
+          <p className="font-display uppercase tracking-[0.2em] text-xs text-cream/50 mb-4">
             Contact
           </p>
-          <p className="font-body text-lg text-cream">
-            {content.contacts.map((number, i) => (
-              <span key={number}>
-                {i > 0 && <span className="mx-3 text-gold-light/60">•</span>}
-                <a
-                  href={`tel:${number}`}
-                  className="hover:text-gold-light transition-colors duration-300"
-                >
-                  {number}
-                </a>
-              </span>
+          <div className="flex flex-wrap items-center justify-center gap-4">
+            {content.contacts.map((number) => (
+              <a
+                key={number}
+                href={`tel:${number}`}
+                className="inline-flex items-center gap-2 rounded-full border border-gold/60 px-6 py-2.5 font-body text-cream hover:bg-gold hover:text-maroon-dark hover:border-gold transition-colors duration-300"
+              >
+                <span aria-hidden="true">📞</span>
+                {number}
+              </a>
             ))}
-          </p>
+          </div>
         </div>
       </Reveal3D>
     </section>
