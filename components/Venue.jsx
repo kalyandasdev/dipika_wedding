@@ -5,9 +5,7 @@ import { DividerFlourish } from "./Motifs";
 import Reveal3D from "./Reveal3D";
 
 export default function Venue() {
-  const mapHref = `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(
-    content.venue.mapQuery
-  )}`;
+  const mapHref = content.venue.mapUrl;
 
   return (
     <section className="relative px-6 py-20 max-w-2xl mx-auto text-center">
