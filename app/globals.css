@@ -1,0 +1,67 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: dark;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background: linear-gradient(120deg, #2c0509, #5c0d14, #3a0a1f, #1c0407, #2c0509);
+  background-size: 400% 400%;
+  animation: gradientFlow 16s ease infinite;
+  background-attachment: fixed;
+}
+
+@keyframes gradientFlow {
+  0% { background-position: 0% 50%; }
+  50% { background-position: 100% 50%; }
+  100% { background-position: 0% 50%; }
+}
+
+@keyframes gradientFlowPaper {
+  0% { background-position: 20% 15%, 80% 75%, 0% 50%; }
+  50% { background-position: 20% 15%, 80% 75%, 100% 50%; }
+  100% { background-position: 20% 15%, 80% 75%, 0% 50%; }
+}
+
+@keyframes twinkle {
+  0%, 100% { opacity: 0; transform: scale(0.3); }
+  50% { opacity: 1; transform: scale(1); }
+}
+
+.gold-text {
+  background: linear-gradient(90deg, #9c7d1a, #e4c874, #c9a227, #e4c874, #9c7d1a);
+  background-size: 200% auto;
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+.bg-paper {
+  background-color: #2c0509;
+  background-image:
+    radial-gradient(circle at 20% 15%, rgba(201,162,39,0.12) 0%, transparent 45%),
+    radial-gradient(circle at 80% 75%, rgba(201,162,39,0.08) 0%, transparent 50%),
+    linear-gradient(120deg, #2c0509, #5c0d14, #3a0a1f, #1c0407, #2c0509);
+  background-size: 100% 100%, 100% 100%, 400% 400%;
+  animation: gradientFlowPaper 16s ease infinite;
+  background-attachment: fixed;
+}
+
+.ornate-border {
+  border: 1.5px solid transparent;
+  border-image: linear-gradient(135deg, #c9a227, #e4c874, #c9a227) 1;
+}
+
+.divider-motif::before,
+.divider-motif::after {
+  content: "";
+  flex: 1;
+  height: 1px;
+  background: linear-gradient(90deg, transparent, #c9a227, transparent);
+}
