@@ -24,7 +24,7 @@ const siteUrl =
 
 export const metadata = {
   metadataBase: new URL(siteUrl),
-  title: "Dipika's Wedding Invitation | দীপীকাৰ শুভ বিবাহ",
+  title: "Dipika's Wedding Invitation | দিপীকাৰ শুভ বিবাহ",
   description:
     "You are cordially invited to the wedding of Dipika Das — Monday, 1st February 2027, Uttar Ganak Gari, Sarbhog, Barpeta, Assam.",
   openGraph: {
